@@ -1,0 +1,54 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    padding-top: 110px;
+}
+.navbar{
+    height: 140px;
+}
+.navbar-brand{
+    display: flex;
+    align-items: center;
+}
+.navbar-brand img{
+    height: 120px;
+    width:auto;
+}
+
+.carousel-item img{
+    height: 95vh;
+    object-fit:cover;
+    color: rgb(177, 7, 7);
+}
+
+.card-img-top{
+    height: 220px;
+    object-fit: cover;
+    width: 100%;
+}
+html{
+    scroll-behavior: smooth;
+    scroll-padding-top: 110px;
+}
+
+/* Mobile Responsive */
+@media (max-width:768px){
+
+    .navbar{
+        height: auto;
+    }
+    .navbar-brand img{
+    height: 100px;
+    }
+    .carousel-item img{
+    height: 50vh;
+    }
+}
+#navbarSupportedContent{
+    font-size: 20px;
+    color: rgb(76, 126, 6);
+    
+}
